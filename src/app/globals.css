@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: #fafbfd;
+    --foreground: #0f172a;
+    --card: #ffffff;
+    --card-foreground: #0f172a;
+    --primary: #6d28d9;
+    --primary-foreground: #ffffff;
+    --secondary: #2563eb;
+    --muted: #f1f5f9;
+    --muted-foreground: #64748b;
+    --border: #e2e8f0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #6d28d9 0%, #2563eb 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #6d28d9 0%, #2563eb 100%);
+}
+
+.hero-mesh {
+  background-color: #fafbfd;
+  background-image:
+    radial-gradient(at 15% 15%, rgba(124, 58, 237, 0.1) 0px, transparent 50%),
+    radial-gradient(at 85% 10%, rgba(37, 99, 235, 0.1) 0px, transparent 50%),
+    radial-gradient(at 50% 80%, rgba(167, 139, 250, 0.08) 0px, transparent 50%);
+}
