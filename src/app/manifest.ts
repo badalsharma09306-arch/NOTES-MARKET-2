@@ -17,6 +17,23 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#6d28d9",
     orientation: "portrait",
     categories: ["education", "books", "productivity"],
+    prefer_related_applications: false,
+    screenshots: [
+      {
+        src: "/screenshot-mobile.png",
+        sizes: "540x960",
+        type: "image/png",
+        form_factor: "narrow",
+        label: "NotesMarket Mobile Experience",
+      },
+      {
+        src: "/screenshot-wide.png",
+        sizes: "1280x720",
+        type: "image/png",
+        form_factor: "wide",
+        label: "NotesMarket Desktop Marketplace",
+      },
+    ],
     icons: [
       {
         src: "/icon-192.png",
