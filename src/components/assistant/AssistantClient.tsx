@@ -189,8 +189,8 @@ export function AssistantClient({
       )}
 
       {/* Conversation */}
-      <div className="rounded-2xl border border-slate-200/80 bg-white p-3 shadow-xs sm:p-5">
-        <div className="min-h-[300px] max-h-[580px] space-y-3 overflow-y-auto pr-0.5 sm:space-y-4 sm:pr-1">
+      <div className="rounded-2xl border border-slate-200/80 bg-white p-2 shadow-xs sm:p-5">
+        <div className="min-h-[380px] max-h-[72vh] space-y-3 overflow-y-auto pr-0.5 sm:space-y-4 sm:pr-1">
           {messages.length === 0 ? (
             <div className="flex h-[260px] flex-col items-center justify-center text-center text-slate-500">
               <Sparkles className="h-8 w-8 text-violet-500" />
