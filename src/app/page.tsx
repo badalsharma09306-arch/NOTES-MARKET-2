@@ -30,10 +30,8 @@ export default async function LandingPage() {
   if (isServerSupabaseConfigured()) {
     try {
       const supabase = await createClient();
-      const {
-        data: { user },
-      } = await supabase.auth.getUser();
-      isAuthenticated = Boolean(user);
+      const { data: claimsData } = await supabase.auth.getClaims();
+      isAuthenticated = Boolean(claimsData?.claims?.sub);
 
       const NOTE_CARD_COLS =
         "id, uploader_id, title, description, university, course, semester, subject, is_free, price, page_count, verification_status, average_rating, downloads_count, created_at, uploader:profiles!notes_uploader_id_fkey(id, full_name, avatar_url, university, course)";
