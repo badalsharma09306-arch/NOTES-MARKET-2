@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { KeyRound, ShieldCheck } from "lucide-react";
+import { KeyRound, LogOut, ShieldCheck } from "lucide-react";
 import { requireSession } from "@/lib/auth/session";
+import { LogoutButton } from "@/components/dashboard/LogoutButton";
 
 export default async function SettingsPage() {
   const session = await requireSession();
@@ -56,6 +57,21 @@ export default async function SettingsPage() {
           >
             Edit Profile
           </Link>
+        </div>
+
+        <div className="flex items-center justify-between border-t border-slate-100 pt-4">
+          <div className="flex items-center gap-3">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-rose-50 text-rose-600">
+              <LogOut className="h-5 w-5" />
+            </div>
+            <div>
+              <h2 className="text-sm font-bold text-slate-900">Sign Out</h2>
+              <p className="text-xs text-slate-500">
+                Log out of your NotesMarket account on this device.
+              </p>
+            </div>
+          </div>
+          <LogoutButton />
         </div>
       </div>
     </div>

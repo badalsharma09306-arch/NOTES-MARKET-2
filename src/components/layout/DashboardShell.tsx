@@ -85,7 +85,7 @@ const SidebarContent = memo(function SidebarContent({
               <Link
                 key={item.href}
                 href={item.href}
-                prefetch={true}
+                prefetch={false}
                 onClick={() => onNavigate?.(item.href)}
                 className={cn(
                   "flex items-center justify-between rounded-xl px-3 py-2.5 text-sm font-semibold transition",
@@ -119,7 +119,7 @@ const SidebarContent = memo(function SidebarContent({
               </div>
               <Link
                 href="/admin"
-                prefetch={true}
+                prefetch={false}
                 onClick={() => onNavigate?.("/admin")}
                 className={cn(
                   "flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-semibold transition",
