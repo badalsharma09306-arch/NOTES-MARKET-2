@@ -177,6 +177,13 @@ export function DashboardShell({
     setPendingHref(null);
   }, [pathname]);
 
+  // Safety guard: never leave the top loading bar stuck if a mobile network request drops
+  useEffect(() => {
+    if (!pendingHref) return;
+    const t = setTimeout(() => setPendingHref(null), 6000);
+    return () => clearTimeout(t);
+  }, [pendingHref]);
+
   const handleNavigate = useCallback(
     (href: string) => {
       if (href !== pathname) {
