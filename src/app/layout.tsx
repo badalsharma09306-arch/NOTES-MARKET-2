@@ -16,6 +16,10 @@ export const metadata: Metadata = {
   },
   description:
     "AI-powered student notes marketplace. Upload verified academic PDFs, discover top university notes, study with Gemini AI, and earn from your knowledge.",
+  icons: {
+    icon: "/icon-192.png",
+    apple: "/icon-512.png",
+  },
 };
 
 export default function RootLayout({
