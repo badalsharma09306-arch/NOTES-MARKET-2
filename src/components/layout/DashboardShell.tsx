@@ -271,7 +271,7 @@ export function DashboardShell({
           </Link>
         </header>
 
-        <main className="mx-auto w-full max-w-6xl flex-1 p-4 sm:p-6 lg:p-8">
+        <main className="mx-auto w-full max-w-6xl flex-1 p-2.5 sm:p-6 lg:p-8">
           {children}
         </main>
         <footer className="border-t border-slate-200/70 bg-white/70 px-6 py-3 text-center text-xs text-slate-500">

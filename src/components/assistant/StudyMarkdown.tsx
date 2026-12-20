@@ -8,7 +8,7 @@ function renderInline(text: string): React.ReactNode[] {
       return (
         <code
           key={idx}
-          className="rounded-md bg-violet-100/70 px-1.5 py-0.5 font-mono text-[13px] font-semibold text-violet-800"
+          className="rounded-md bg-violet-100/70 px-1.5 py-0.5 font-mono text-[12px] font-semibold text-violet-800 sm:text-[13px]"
         >
           {token.slice(1, -1)}
         </code>
@@ -73,10 +73,10 @@ export function StudyMarkdown({ content }: { content: string }) {
       const text = headingMatch[2];
       const cls =
         level === 1
-          ? "mt-4 mb-2 text-lg font-extrabold text-slate-900"
+          ? "mt-3 mb-1.5 text-[15px] font-extrabold text-slate-900 sm:mt-4 sm:mb-2 sm:text-lg"
           : level === 2
-            ? "mt-4 mb-1.5 text-base font-bold text-violet-900"
-            : "mt-3 mb-1 text-[15px] font-bold text-slate-900";
+            ? "mt-3 mb-1 text-[14px] font-bold text-violet-900 sm:mt-4 sm:mb-1.5 sm:text-base"
+            : "mt-2.5 mb-1 text-[13.5px] font-bold text-slate-900 sm:mt-3 sm:text-[15px]";
       blocks.push(
         <h3 key={blocks.length} className={cls}>
           {renderInline(text)}
@@ -96,7 +96,7 @@ export function StudyMarkdown({ content }: { content: string }) {
       blocks.push(
         <ul
           key={blocks.length}
-          className="my-2 list-disc space-y-1.5 pl-5 text-[15px] leading-relaxed text-slate-700"
+          className="my-1.5 list-disc space-y-1 pl-4 text-[13px] leading-6 text-slate-700 sm:my-2 sm:space-y-1.5 sm:pl-5 sm:text-[15px] sm:leading-7"
         >
           {items.map((item, idx) => (
             <li key={idx}>{renderInline(item)}</li>
@@ -116,7 +116,7 @@ export function StudyMarkdown({ content }: { content: string }) {
       blocks.push(
         <ol
           key={blocks.length}
-          className="my-2 list-decimal space-y-1.5 pl-5 text-[15px] leading-relaxed text-slate-700"
+          className="my-1.5 list-decimal space-y-1 pl-4 text-[13px] leading-6 text-slate-700 sm:my-2 sm:space-y-1.5 sm:pl-5 sm:text-[15px] sm:leading-7"
         >
           {items.map((item, idx) => (
             <li key={idx}>{renderInline(item)}</li>
@@ -137,7 +137,7 @@ export function StudyMarkdown({ content }: { content: string }) {
     blocks.push(
       <p
         key={blocks.length}
-        className="my-1.5 text-[15px] leading-7 text-slate-700"
+        className="my-1 text-[13px] leading-6 text-slate-700 sm:my-1.5 sm:text-[15px] sm:leading-7"
       >
         {renderInline(trimmed)}
       </p>

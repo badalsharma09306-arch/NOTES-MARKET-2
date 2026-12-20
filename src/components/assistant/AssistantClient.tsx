@@ -189,8 +189,8 @@ export function AssistantClient({
       )}
 
       {/* Conversation */}
-      <div className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-xs">
-        <div className="min-h-[300px] max-h-[520px] space-y-4 overflow-y-auto pr-1">
+      <div className="rounded-2xl border border-slate-200/80 bg-white p-3 shadow-xs sm:p-5">
+        <div className="min-h-[300px] max-h-[580px] space-y-3 overflow-y-auto pr-0.5 sm:space-y-4 sm:pr-1">
           {messages.length === 0 ? (
             <div className="flex h-[260px] flex-col items-center justify-center text-center text-slate-500">
               <Sparkles className="h-8 w-8 text-violet-500" />
@@ -211,10 +211,10 @@ export function AssistantClient({
                 }`}
               >
                 <div
-                  className={`max-w-[88%] rounded-2xl px-5 py-3.5 ${
+                  className={`rounded-2xl ${
                     m.role === "user"
-                      ? "gradient-bg whitespace-pre-wrap text-sm font-medium leading-relaxed text-white shadow-xs"
-                      : "border border-slate-200/90 bg-slate-50/70 text-slate-800 shadow-2xs"
+                      ? "gradient-bg max-w-[90%] whitespace-pre-wrap px-3.5 py-2 text-xs font-medium leading-relaxed text-white shadow-xs sm:px-4 sm:py-2.5 sm:text-sm"
+                      : "w-full border border-slate-200/90 bg-slate-50/70 px-3.5 py-2.5 text-slate-800 shadow-2xs sm:max-w-[92%] sm:px-5 sm:py-3.5"
                   }`}
                 >
                   {m.role === "user" ? (
